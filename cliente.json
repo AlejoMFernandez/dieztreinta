@@ -1,0 +1,702 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "dieztreinta",
+ "nombre": "Dieztreinta",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "demoVersion": 1,
+ "whatsapp": "5491173580136",
+ "instagram": "dieztreintarestaurante",
+ "prefijoPedido": "DT",
+ "meitre": "https://dieztreinta.meitre.com/",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/letras.svg",
+  "logoPanel": "img/letras-claro.svg",
+  "logoClaro": "img/letras-claro.svg",
+  "isotipo": "img/isotipo.svg",
+  "favicon": "img/isotipo.svg",
+  "colores": {
+   "fondo": "#fffdf6",
+   "superficie": "#ffffff",
+   "texto": "#003030",
+   "primario": "#003030",
+   "sobrePrimario": "#fffdf6",
+   "acento": "#e39ca0",
+   "sobreAcento": "#003030",
+   "borde": "#003030"
+  },
+  "fuentes": {
+   "titulos": "'Archivo', sans-serif",
+   "texto": "'Plex', sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "recta",
+   "sombra": "ninguna",
+   "borde": "2px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": false,
+  "reservas": false,
+  "admin": true
+ },
+ "horarios": {
+  "lun": [],
+  "mar": [
+   [
+    "19:30",
+    "23:30"
+   ]
+  ],
+  "mie": [
+   [
+    "19:30",
+    "23:30"
+   ]
+  ],
+  "jue": [
+   [
+    "19:30",
+    "23:30"
+   ]
+  ],
+  "vie": [
+   [
+    "19:30",
+    "00:00"
+   ]
+  ],
+  "sab": [
+   [
+    "19:30",
+    "00:00"
+   ]
+  ],
+  "dom": []
+ },
+ "eventosTipos": [
+  {
+   "id": "vinilos",
+   "nombre": "Noche de vinilos"
+  },
+  {
+   "id": "escucha",
+   "nombre": "Ciclo de escucha"
+  },
+  {
+   "id": "cena",
+   "nombre": "Cena especial"
+  },
+  {
+   "id": "popup",
+   "nombre": "Pop-up"
+  }
+ ],
+ "eventos": [
+  {
+   "id": "cena-fin-de-anio",
+   "tipo": "cena",
+   "nombre": "Cena de fin de año",
+   "fecha": "2026-12-31",
+   "hora": "19:30",
+   "cupo": 40,
+   "precio": null,
+   "descripcion": "Menú por pasos\nMaridaje de vinos y mocktails\nMúsica en vinilo",
+   "reserva": false,
+   "foto": "img/n-003.webp"
+  },
+  {
+   "id": "charanga-1219",
+   "tipo": "vinilos",
+   "nombre": "La Charanga",
+   "fecha": "2026-12-19",
+   "hora": "21:00",
+   "cupo": 40,
+   "precio": null,
+   "descripcion": "Salsa deluxe\nMarco La Clave y Fito Saoco\nPresentan Dieztreinta y Groove Cargo",
+   "reserva": false,
+   "foto": "img/n-004.webp"
+  },
+  {
+   "id": "wine-groove-1212",
+   "tipo": "vinilos",
+   "nombre": "Wine & Groove",
+   "fecha": "2026-12-12",
+   "hora": "21:00",
+   "cupo": 40,
+   "precio": null,
+   "descripcion": "DJ Metra\nGroove Cargo\nVinos y vinilos",
+   "reserva": false,
+   "foto": "img/n-007.webp"
+  },
+  {
+   "id": "deep-cutz-5",
+   "tipo": "vinilos",
+   "nombre": "Deep Cutz vol. 5",
+   "fecha": "2026-12-05",
+   "hora": "21:00",
+   "cupo": 40,
+   "precio": null,
+   "descripcion": "Open decks: traé tus vinilos\nSolo vinilo\nJoyas escondidas entre surcos",
+   "reserva": false,
+   "foto": "img/n-009.webp"
+  },
+  {
+   "id": "tropico-3",
+   "tipo": "vinilos",
+   "nombre": "Trópico vol. 3",
+   "fecha": "2026-11-14",
+   "hora": "20:00",
+   "cupo": 40,
+   "precio": null,
+   "descripcion": "DJ set: Mig\nTragos: CKTL.EXE",
+   "reserva": false,
+   "foto": "img/n-024.webp"
+  },
+  {
+   "id": "deep-cutz-4",
+   "tipo": "vinilos",
+   "nombre": "Deep Cutz vol. 4",
+   "fecha": "2026-11-07",
+   "hora": "21:00",
+   "cupo": 40,
+   "precio": null,
+   "descripcion": "Curaduría: Poe\nInvitado: Edmo\nSolo vinilo",
+   "reserva": false,
+   "foto": "img/n-025.webp"
+  },
+  {
+   "id": "tropico-2",
+   "tipo": "vinilos",
+   "nombre": "Trópico vol. 2",
+   "fecha": "2026-10-13",
+   "hora": "21:00",
+   "cupo": 40,
+   "precio": null,
+   "descripcion": "DJ set: DJ Hooch\nTragos: CKTL.EXE",
+   "reserva": false,
+   "foto": "img/n-036.webp"
+  },
+  {
+   "id": "deep-cutz-queen-k",
+   "tipo": "vinilos",
+   "nombre": "Deep Cutz con Queen K",
+   "fecha": "2026-10-10",
+   "hora": "21:00",
+   "cupo": 40,
+   "precio": null,
+   "descripcion": "Curaduría: Poe\nInvitada: Queen K\nChef invitada: Connie Oviedo",
+   "reserva": false,
+   "foto": "img/n-033.webp"
+  },
+  {
+   "id": "meet-the-record",
+   "tipo": "escucha",
+   "nombre": "Meet the Record",
+   "fecha": "2026-07-25",
+   "hora": "20:00",
+   "cupo": 40,
+   "precio": null,
+   "descripcion": "Maria Fumaça, Banda Black Rio\nDJ invitado: Nachete\nDisquería: Dumonde Records",
+   "reserva": false,
+   "foto": "img/n-047.webp"
+  }
+ ],
+ "textos": {
+  "eventos": "Agenda",
+  "eventosSub": "Cargá la noche con su afiche y entra sola al cajón de la web. Cuando pasa la fecha, queda como «Ya sonó».",
+  "eventoNuevo": "Nueva noche",
+  "evento": "Noche",
+  "eventosVacio": "No hay noches cargadas. Sumá la próxima.",
+  "eventosPasados": "Ya sonaron",
+  "eventoSinReserva": "Las mesas se reservan por Meitre",
+  "eventoDesc": "Lado B: qué pasa esa noche (un renglón por dato)"
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "entradas",
+    "nombre": "Entradas",
+    "orden": 0
+   },
+   {
+    "id": "platos",
+    "nombre": "Platos",
+    "orden": 1
+   },
+   {
+    "id": "postres",
+    "nombre": "Postres",
+    "orden": 2
+   },
+   {
+    "id": "extras",
+    "nombre": "Extras",
+    "orden": 3
+   },
+   {
+    "id": "tintas",
+    "nombre": "Uvas tintas",
+    "orden": 4
+   },
+   {
+    "id": "blancas",
+    "nombre": "Uvas blancas",
+    "orden": 5
+   },
+   {
+    "id": "tragos",
+    "nombre": "Otros tragos",
+    "orden": 6
+   },
+   {
+    "id": "sin-alcohol",
+    "nombre": "Sin alcohol",
+    "orden": 7
+   }
+  ],
+  "productos": [
+   {
+    "id": "cebollas-asadas-y-quesos",
+    "categoria": "entradas",
+    "nombre": "Cebollas asadas y quesos",
+    "descripcion": "Cebollas al horno, crema de queso azul, brie fundido, miel orgánica, peras y focaccia casera",
+    "precio": 17600,
+    "orden": 0
+   },
+   {
+    "id": "berenjenas-unagi",
+    "categoria": "entradas",
+    "nombre": "Berenjenas “Unagi”",
+    "descripcion": "Berenjenas glaseadas en salsa unagi, alioli de cenizas, hierbas, pickles de la casa, sésamo negro",
+    "precio": 22000,
+    "foto": "img/p-unagi.webp",
+    "orden": 1
+   },
+   {
+    "id": "hongos-en-texturas",
+    "categoria": "entradas",
+    "nombre": "Hongos en texturas",
+    "descripcion": "Mousse de champiñones, portobellos confit, gírgolas, semillas de girasol tostadas, cebolla y aceite verde",
+    "precio": 25800,
+    "orden": 2
+   },
+   {
+    "id": "papas-crocantes-y-crema-acida",
+    "categoria": "entradas",
+    "nombre": "Papas crocantes y crema ácida",
+    "descripcion": "Terrina crocante de papas en láminas, crema ácida, ciboulette y cebolla quemada",
+    "precio": 16800,
+    "orden": 3
+   },
+   {
+    "id": "croquetas-de-mar",
+    "categoria": "entradas",
+    "nombre": "Croquetas de mar",
+    "descripcion": "Pescado, langos, calamar y verdeo, alioli de ajo negro y algas con pickles de jengibre",
+    "precio": 15000,
+    "variantes": [
+     {
+      "id": "x3",
+      "nombre": "3 unidades",
+      "precio": 15000
+     },
+     {
+      "id": "x5",
+      "nombre": "5 unidades",
+      "precio": 22000
+     }
+    ],
+    "orden": 4
+   },
+   {
+    "id": "chauchas-tzatziki",
+    "categoria": "entradas",
+    "nombre": "Chauchas tzatziki",
+    "descripcion": "Chauchas salteadas con sésamo y pimienta szchuan, yogurt griego casero, pepino, pickles y hierbas frescas",
+    "precio": 16000,
+    "orden": 5
+   },
+   {
+    "id": "hinojos-con-azafran",
+    "categoria": "entradas",
+    "nombre": "Hinojos con azafrán",
+    "descripcion": "Hinojos braseados con manteca y azafrán, pan grattato, nueces tostadas, crema de vino blanco y tomillo",
+    "precio": 16720,
+    "orden": 6
+   },
+   {
+    "id": "pan-y-manteca-del-dia",
+    "categoria": "entradas",
+    "nombre": "Pan y manteca del día",
+    "descripcion": "",
+    "precio": 8200,
+    "orden": 7
+   },
+   {
+    "id": "chipa-de-ossobuco-y-cabra",
+    "categoria": "platos",
+    "nombre": "Chipá de ossobuco y cabra",
+    "descripcion": "Pan de quesos, relleno de ossobuco, jugo de cocción, crema de calabaza y encurtidos",
+    "precio": 24800,
+    "orden": 8
+   },
+   {
+    "id": "arroz-de-setas",
+    "categoria": "platos",
+    "nombre": "Arroz de setas",
+    "descripcion": "Arroz arborio meloso, sofrito casero, caldo de hongos, demi-glace, setas variadas y parmesano",
+    "precio": 34200,
+    "orden": 9
+   },
+   {
+    "id": "tataki-de-bife-de-chorizo",
+    "categoria": "platos",
+    "nombre": "Tataki de bife de chorizo",
+    "descripcion": "Bife de chorizo marinado, encurtidos, ponzu de naranja rostizada, verdeo y cebolla morada, en hojas de shiso",
+    "precio": 38000,
+    "foto": "img/p-tataki.webp",
+    "orden": 10
+   },
+   {
+    "id": "costillas-glaceadas",
+    "categoria": "platos",
+    "nombre": "Costillas glaceadas",
+    "descripcion": "Costillas 2 cocciones, kimchi, batata a la miel, edamame con sésamo, jugo de cocción y gochujang",
+    "precio": 35600,
+    "orden": 11
+   },
+   {
+    "id": "aguachile-de-melon",
+    "categoria": "platos",
+    "nombre": "Aguachile de melón",
+    "descripcion": "Pescado fresco, aderezo de melón, limón y jalapeños verdes, tomates frescos, pickles y hierbas frescas",
+    "precio": 20200,
+    "orden": 12
+   },
+   {
+    "id": "curry-de-langostinos",
+    "categoria": "platos",
+    "nombre": "Curry de langostinos",
+    "descripcion": "Langos grillados, curry amarillo de coco, vegetales frescos, pan naan, arroz blanco, hierbas y chicharrón de arroz",
+    "precio": 38520,
+    "foto": "img/p-curry.webp",
+    "orden": 13
+   },
+   {
+    "id": "kfc-korean-fried-chicken",
+    "categoria": "platos",
+    "nombre": "KFC · Korean Fried Chicken",
+    "descripcion": "Pollo frito coreano, arroz blanco, kimchi, salsa agridulce, sésamo y verdeo. Opción vegetariana con hongos fritos crocantes",
+    "precio": 24500,
+    "orden": 14
+   },
+   {
+    "id": "pesca-del-dia",
+    "categoria": "platos",
+    "nombre": "Pesca del día",
+    "descripcion": "La que llegó hoy. Preguntá en la mesa",
+    "precio": 30700,
+    "foto": "img/p-pesca.webp",
+    "orden": 15
+   },
+   {
+    "id": "cremoso-de-choco",
+    "categoria": "postres",
+    "nombre": "Cremoso de choco",
+    "descripcion": "Mousse de chocolate semiamargo en dos capas, tierra de cacao y frutas de estación",
+    "precio": 14200,
+    "orden": 16
+   },
+   {
+    "id": "frutas-y-mascarpone",
+    "categoria": "postres",
+    "nombre": "Frutas y mascarpone",
+    "descripcion": "Semimousse de mascarpone, fruta de estación en texturas y helado casero",
+    "precio": 14200,
+    "orden": 17
+   },
+   {
+    "id": "kimchi",
+    "categoria": "extras",
+    "nombre": "Kimchi",
+    "descripcion": "",
+    "precio": 5000,
+    "orden": 18
+   },
+   {
+    "id": "panera",
+    "categoria": "extras",
+    "nombre": "Panera",
+    "descripcion": "",
+    "precio": 5000,
+    "orden": 19
+   },
+   {
+    "id": "arroz",
+    "categoria": "extras",
+    "nombre": "Arroz",
+    "descripcion": "",
+    "precio": 5000,
+    "orden": 20
+   },
+   {
+    "id": "arepitas-crocantes",
+    "categoria": "extras",
+    "nombre": "Arepitas crocantes",
+    "descripcion": "",
+    "precio": 5000,
+    "orden": 21
+   },
+   {
+    "id": "anaia",
+    "categoria": "tintas",
+    "nombre": "Anaia",
+    "descripcion": "Rosé Malbec · Mendoza",
+    "precio": 26520,
+    "orden": 22
+   },
+   {
+    "id": "lala-la",
+    "categoria": "tintas",
+    "nombre": "Lala Lá",
+    "descripcion": "Rosé · Mendoza",
+    "precio": 38000,
+    "orden": 23
+   },
+   {
+    "id": "santa-julia-la-vaquita",
+    "categoria": "tintas",
+    "nombre": "Santa Julia La Vaquita",
+    "descripcion": "Clarette · Mendoza",
+    "precio": 26000,
+    "orden": 24
+   },
+   {
+    "id": "tigerstone",
+    "categoria": "tintas",
+    "nombre": "Tigerstone",
+    "descripcion": "Garnacha · Salta",
+    "precio": 47200,
+    "orden": 25
+   },
+   {
+    "id": "turbio",
+    "categoria": "tintas",
+    "nombre": "Turbio",
+    "descripcion": "Pinot Noir · Mendoza",
+    "precio": 33500,
+    "orden": 26
+   },
+   {
+    "id": "manos-negras-red-soil",
+    "categoria": "tintas",
+    "nombre": "Manos Negras Red Soil",
+    "descripcion": "Pinot Noir · Mendoza",
+    "precio": 35000,
+    "orden": 27
+   },
+   {
+    "id": "lala-la-criolla",
+    "categoria": "tintas",
+    "nombre": "Lala Lá",
+    "descripcion": "Criolla · Mendoza",
+    "precio": 34000,
+    "orden": 28
+   },
+   {
+    "id": "krontiras",
+    "categoria": "tintas",
+    "nombre": "Krontiras",
+    "descripcion": "Tempranillo · Mendoza",
+    "precio": 47250,
+    "orden": 29
+   },
+   {
+    "id": "macollo",
+    "categoria": "tintas",
+    "nombre": "Macollo",
+    "descripcion": "Sangiovese · Mendoza",
+    "precio": 42000,
+    "orden": 30
+   },
+   {
+    "id": "anaia-tinto-de-agrelo",
+    "categoria": "tintas",
+    "nombre": "Anaia",
+    "descripcion": "Tinto de Agrelo · Mendoza",
+    "precio": 25800,
+    "orden": 31
+   },
+   {
+    "id": "antro",
+    "categoria": "tintas",
+    "nombre": "Antro",
+    "descripcion": "Bonarda · Mendoza",
+    "precio": 30800,
+    "orden": 32
+   },
+   {
+    "id": "krontiras-mikron",
+    "categoria": "tintas",
+    "nombre": "Krontiras Mikron",
+    "descripcion": "Malbec · Mendoza",
+    "precio": 27000,
+    "orden": 33
+   },
+   {
+    "id": "lala-la-malbec",
+    "categoria": "tintas",
+    "nombre": "Lala Lá",
+    "descripcion": "Malbec · Mendoza",
+    "precio": 48000,
+    "orden": 34
+   },
+   {
+    "id": "rio-de-los-ciervos",
+    "categoria": "tintas",
+    "nombre": "Río de los Ciervos",
+    "descripcion": "Malbec · Patagonia",
+    "precio": 47500,
+    "orden": 35
+   },
+   {
+    "id": "araucana-ribera-del-cuarzo",
+    "categoria": "tintas",
+    "nombre": "Araucana Ribera del Cuarzo",
+    "descripcion": "Malbec · Patagonia",
+    "precio": 71200,
+    "orden": 36
+   },
+   {
+    "id": "tempus-alba",
+    "categoria": "tintas",
+    "nombre": "Tempus Alba",
+    "descripcion": "Cabernet Sauvignon · Mendoza",
+    "precio": 39400,
+    "orden": 37
+   },
+   {
+    "id": "anaia-cabernet-franc",
+    "categoria": "tintas",
+    "nombre": "Anaia",
+    "descripcion": "Cabernet Franc · Mendoza",
+    "precio": 32000,
+    "orden": 38
+   },
+   {
+    "id": "por-copa",
+    "categoria": "tintas",
+    "nombre": "Por copa",
+    "descripcion": "Tinto o rosé del día · Preguntar",
+    "precio": 9000,
+    "orden": 39
+   },
+   {
+    "id": "zaha",
+    "categoria": "blancas",
+    "nombre": "Zaha",
+    "descripcion": "Marsanne · Mendoza",
+    "precio": 42720,
+    "orden": 40
+   },
+   {
+    "id": "anaia-sauvignon-blanc",
+    "categoria": "blancas",
+    "nombre": "Anaia",
+    "descripcion": "Sauvignon Blanc · Mendoza",
+    "precio": 28000,
+    "orden": 41
+   },
+   {
+    "id": "jengibre",
+    "categoria": "blancas",
+    "nombre": "Jengibre",
+    "descripcion": "Chardonnay · Mendoza",
+    "precio": 27600,
+    "orden": 42
+   },
+   {
+    "id": "por-copa-blanco-del-dia",
+    "categoria": "blancas",
+    "nombre": "Por copa",
+    "descripcion": "Blanco del día · Preguntar",
+    "precio": 9000,
+    "orden": 43
+   },
+   {
+    "id": "cerveza-en-lata",
+    "categoria": "tragos",
+    "nombre": "Cerveza en lata",
+    "descripcion": "",
+    "precio": 9000,
+    "orden": 44
+   },
+   {
+    "id": "vermut",
+    "categoria": "tragos",
+    "nombre": "Vermut",
+    "descripcion": "",
+    "precio": 12000,
+    "orden": 45
+   },
+   {
+    "id": "gin-tonic",
+    "categoria": "tragos",
+    "nombre": "Gin tonic",
+    "descripcion": "",
+    "precio": 12000,
+    "orden": 46
+   },
+   {
+    "id": "negroni",
+    "categoria": "tragos",
+    "nombre": "Negroni",
+    "descripcion": "",
+    "precio": 15000,
+    "orden": 47
+   },
+   {
+    "id": "agua-con-o-sin-gas",
+    "categoria": "sin-alcohol",
+    "nombre": "Agua con o sin gas",
+    "descripcion": "",
+    "precio": 3000,
+    "orden": 48
+   },
+   {
+    "id": "limonada-de-cedron",
+    "categoria": "sin-alcohol",
+    "nombre": "Limonada de cedrón",
+    "descripcion": "",
+    "precio": 8000,
+    "orden": 49
+   },
+   {
+    "id": "hibiscus-camomila",
+    "categoria": "sin-alcohol",
+    "nombre": "Hibiscus & camomila",
+    "descripcion": "",
+    "precio": 8000,
+    "orden": 50
+   },
+   {
+    "id": "ice-green-tea-honey",
+    "categoria": "sin-alcohol",
+    "nombre": "Ice green tea & honey",
+    "descripcion": "",
+    "precio": 8000,
+    "orden": 51
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+/* /carta y /admin con la identidad de Dieztreinta */
+.kmn-sec__t,.kmn-item__n,.kad-head h1,.kad-login h1,.kit-pop h2{font-weight:900!important;font-stretch:125%;text-transform:uppercase!important;letter-spacing:-.015em!important;line-height:1!important}
+.kad-head h1{font-size:clamp(1.500rem,2.6vw,2.200rem)!important}.kit-pop h2{font-size:1.350rem!important}
+.kad-ev__n h2{font-weight:600;font-family:Archivo,sans-serif;font-stretch:115%}
+.kit-menu .kmn-top{background:#e39ca0;border-bottom:4px solid #003030;padding-bottom:26px;position:relative;overflow:hidden}
+.kit-menu .kmn-top::before,.kit-menu .kmn-top::after{content:"";position:absolute;bottom:-3px;width:104px;height:112px;background:url(../img/disco.svg) 50% 100%/contain no-repeat;left:max(8px,calc(50% - 370px))}
+.kit-menu .kmn-top::after{background-image:url(../img/botella.svg);left:auto;right:max(8px,calc(50% - 370px))}
+.kit-menu .kmn-estado{background:#fffdf6!important;color:#003030!important;border:2px solid #003030;border-radius:0;position:relative;z-index:1}
+.kit-menu .kmn-logo img{height:clamp(84px,22vw,112px)}
+.kit-menu .kmn-item__n{font-size:1.060rem!important;line-height:1.08!important}.kit-menu .kmn-item__d{color:#003030;font-size:1.020rem}
+.kit-menu .kmn-item{border-bottom-style:solid}
+.kit-menu .kmn-chip{font-weight:600;font-family:Plex,sans-serif;font-size:1.040rem}
+.kit-menu .kmn-pie{background:#c8d49e}
